@@ -95,7 +95,7 @@ A collaborative web application developed in a hackathon environment.
 
 ## `// Featured Projects`
 
-### 01 — [Faso Bus Booking Platform](https://fasobus-booking.vercel.app/)
+### 01 — [Faso Bus Booking Platform](https://faso-bus-booking.vercel.app/)
 
 **Technologies:** TypeScript · JavaScript
 
